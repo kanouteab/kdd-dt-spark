@@ -1,0 +1,9 @@
+# Fichiers et dossiers Maven
+target/
+
+# Fichiers et dossiers IntelliJ
+.idea/
+*.iml
+
+# Log files
+*.log
